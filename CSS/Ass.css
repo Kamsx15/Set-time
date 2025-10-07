@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+.table-container{
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    flex-direction: column;
+}
+.table-row{
+    display: flex;
+    border-bottom: 2px solid #eee;
+}
+.table-cell-header,
+.table-cell{
+    display: table-cell;
+    padding: 10px;
+    border: 2px solid #ccc;
+}
+
+.table-cell-header{
+    font-weight: bold;
+    background-color: #f2f2f2;
+}
+.table-row ul{
+    list-style: none;
+    display: flex;
+    width: 100%;
+}
+.table-row li{
+    flex: 1;
+    padding: 8px;
+    text-align: center;
+}
+.table-header li{
+    font-weight: bold;
+    background-color: #f0f0f0;
+}
+.table-row:last-child{
+    border-bottom: none;
+}
+                                   

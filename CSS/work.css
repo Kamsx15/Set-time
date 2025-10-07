@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+.div2{
+    text-align: center;
+}
+.duration{
+    text-align: center;
+}
+span{
+    color: red;
+    font-size: 20px;
+}
+.duration{
+    h3{
+        font-size: 26px;
+    }
+}
+.digi{
+    font-size: 40px;
+    color: rgb(235, 211, 182);
+}
+

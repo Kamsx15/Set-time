@@ -1,0 +1,29 @@
+body{
+    height: 100vh;
+    background-color: antiquewhite;
+    font-size: 30px;
+    display: grid;
+    grid-template-areas: 
+    'hd hd hd'
+    'nv mn mn'
+    'nv ft ft'
+    ;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: 60px 4fr 60px;
+}
+header{
+    background-color: aqua;
+    grid-area: hd;
+}
+nav{
+    background-color: blueviolet;
+    grid-area: nv;
+}
+main{
+    background-color: deeppink;
+    grid-area: mn;
+}
+footer{
+    background-color: lightsalmon;
+    grid-area: ft;
+}

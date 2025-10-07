@@ -1,0 +1,64 @@
+body{
+    padding-left: 400px;
+}
+.item1{
+    height: 500px;
+    width: 500px;
+    background-color: antiquewhite;
+    font-size: 40px;
+    display: grid;
+    grid-template-areas: 
+    'nv nv nv nv'
+    'ho ho sd sd'
+    'ho ho sd sd'
+    'ts ts ts fm'
+    'ft ft ft ft'
+    'ft ft ft ft';
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+    grid-template-rows: 2fr 2fr 2fr 2fr;
+    gap: 7px;
+    
+}
+header{
+    background-color: aqua;
+    grid-area: nv;
+    text-align: center;
+    padding-top: 25px;
+    border: 1px solid black;
+}
+.hero{
+    background-color: darkmagenta;
+    grid-area: ho;
+    border: 1px solid black;
+    text-align: center;
+    padding-top: 70px;
+    font-size: 50px;
+}
+.side{
+    background-color: dodgerblue;
+    grid-area: sd;
+    border: 1px solid black;
+     text-align: center;
+    padding-top: 70px;
+    font-size: 50px;
+}
+.test{
+    background-color: magenta;
+    grid-area: ts;
+    text-align: center;
+    padding-top: 25px;
+    border: 1px solid black;
+}
+.form{
+    background-color: lightsalmon;
+    grid-area: fm;
+    border: 1px solid black;
+     text-align: center;
+    padding-top: 30px;
+}
+footer{
+    background-color: red;
+    grid-area: ft;
+    text-align: center;
+    border: 1px solid black;
+}

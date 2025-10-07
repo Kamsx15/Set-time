@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+body{
+    /* background-image: url(/CSS/maxresdefault.jpg); */
+    background-position: cover;
+    background-size: cover;
+    /* background:linear-gradient(360deg,pink,cyan); */
+    height:100vh;
+    background: radial-gradient(gray,steelblue,cyan,indigo,pink);
+}
+ul :nth-child(1){
+    color:magenta;
+    font-size: 2rem;
+    font-weight: bold;
+}
+ul :nth-child(2){
+    color: aqua;
+    font-size: 2rem;
+    font-weight: bold;
+}
+ul :nth-child(3){
+    color:blueviolet;
+    font-size: 2rem;
+    font-weight: bold;
+}
+ul :nth-child(4){
+    color: fuchsia;
+    font-size: 2rem;
+    font-weight: bold;
+}
+ul :nth-child(5){
+    color: gold;
+    font-size: 2rem;
+    font-weight: bold;
+}
